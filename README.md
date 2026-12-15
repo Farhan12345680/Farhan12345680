@@ -2,7 +2,6 @@
 
 ### Aspiring Machine Learning Engineer
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Farhan12345680" alt="Farhan12345680" /></a> </p>
 
 - 🔭 I'm currently working on **A machine learning related research paper**
 
