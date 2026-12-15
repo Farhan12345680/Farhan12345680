@@ -1,6 +1,5 @@
 # Hi 👋, I'm Farhan Adib
 
-### Aspiring Machine Learning Engineer
 
 
 - 🔭 I'm currently working on **A machine learning related research paper**
