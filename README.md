@@ -14,7 +14,7 @@
 
 - 📫 How to reach me **farhanadib577@gmail.com**
 
-- ⚡ Fun fact **I am currently focusing on Competitive Programming**
+- ⚡ Fun fact **I am also active on various competitive programming platform**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
